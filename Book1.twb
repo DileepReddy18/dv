@@ -1,0 +1,711 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20252.25.0514.2217                               -->
+<workbook original-version='18.1' source-build='2025.2.0 (20252.25.0514.2217)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AnimationOnByDefault />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='zomatocleaned' inline='true' name='federated.0kfi7a10ffwmk915ee50511crgb5' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='zomatocleaned' name='textscan.11tfwvm0j9u5j61d29m0o0ozjgqn'>
+            <connection class='textscan' directory='C:/Users/dilee/Downloads' filename='zomatocleaned.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.11tfwvm0j9u5j61d29m0o0ozjgqn' name='zomatocleaned.csv' table='[zomatocleaned#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+            <column datatype='integer' name='id' ordinal='0' />
+            <column datatype='string' name='name' ordinal='1' />
+            <column datatype='string' name='online_order' ordinal='2' />
+            <column datatype='string' name='book_table' ordinal='3' />
+            <column datatype='real' name='rating' ordinal='4' />
+            <column datatype='integer' name='votes' ordinal='5' />
+            <column datatype='string' name='location' ordinal='6' />
+            <column datatype='string' name='rest_type' ordinal='7' />
+            <column datatype='string' name='dish_liked' ordinal='8' />
+            <column datatype='string' name='cuisines' ordinal='9' />
+            <column datatype='integer' name='approx_cost' ordinal='10' />
+            <column datatype='string' name='type' ordinal='11' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[zomatocleaned.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;₹&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_IN&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>id</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[id]</local-name>
+            <parent-name>[zomatocleaned.csv]</parent-name>
+            <remote-alias>id</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[zomatocleaned.csv_BCC42EC9AA1049D9A301101514947705]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[name]</local-name>
+            <parent-name>[zomatocleaned.csv]</parent-name>
+            <remote-alias>name</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[zomatocleaned.csv_BCC42EC9AA1049D9A301101514947705]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>online_order</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[online_order]</local-name>
+            <parent-name>[zomatocleaned.csv]</parent-name>
+            <remote-alias>online_order</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[zomatocleaned.csv_BCC42EC9AA1049D9A301101514947705]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>book_table</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[book_table]</local-name>
+            <parent-name>[zomatocleaned.csv]</parent-name>
+            <remote-alias>book_table</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[zomatocleaned.csv_BCC42EC9AA1049D9A301101514947705]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>rating</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[rating]</local-name>
+            <parent-name>[zomatocleaned.csv]</parent-name>
+            <remote-alias>rating</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[zomatocleaned.csv_BCC42EC9AA1049D9A301101514947705]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>votes</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[votes]</local-name>
+            <parent-name>[zomatocleaned.csv]</parent-name>
+            <remote-alias>votes</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[zomatocleaned.csv_BCC42EC9AA1049D9A301101514947705]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>location</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[location]</local-name>
+            <parent-name>[zomatocleaned.csv]</parent-name>
+            <remote-alias>location</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[zomatocleaned.csv_BCC42EC9AA1049D9A301101514947705]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>rest_type</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[rest_type]</local-name>
+            <parent-name>[zomatocleaned.csv]</parent-name>
+            <remote-alias>rest_type</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[zomatocleaned.csv_BCC42EC9AA1049D9A301101514947705]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>dish_liked</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[dish_liked]</local-name>
+            <parent-name>[zomatocleaned.csv]</parent-name>
+            <remote-alias>dish_liked</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[zomatocleaned.csv_BCC42EC9AA1049D9A301101514947705]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>cuisines</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[cuisines]</local-name>
+            <parent-name>[zomatocleaned.csv]</parent-name>
+            <remote-alias>cuisines</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[zomatocleaned.csv_BCC42EC9AA1049D9A301101514947705]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>approx_cost</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[approx_cost]</local-name>
+            <parent-name>[zomatocleaned.csv]</parent-name>
+            <remote-alias>approx_cost</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[zomatocleaned.csv_BCC42EC9AA1049D9A301101514947705]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>type</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[type]</local-name>
+            <parent-name>[zomatocleaned.csv]</parent-name>
+            <remote-alias>type</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[zomatocleaned.csv_BCC42EC9AA1049D9A301101514947705]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='zomatocleaned.csv' datatype='table' name='[__tableau_internal_object_id__].[zomatocleaned.csv_BCC42EC9AA1049D9A301101514947705]' role='measure' type='quantitative' />
+      <column caption='Approx Cost' datatype='integer' name='[approx_cost]' role='measure' type='quantitative' />
+      <column caption='Book Table' datatype='string' name='[book_table]' role='dimension' type='nominal' />
+      <column caption='Cuisines' datatype='string' name='[cuisines]' role='dimension' type='nominal' />
+      <column caption='Dish Liked' datatype='string' name='[dish_liked]' role='dimension' type='nominal' />
+      <column caption='Id' datatype='integer' name='[id]' role='dimension' type='ordinal' />
+      <column caption='Location' datatype='string' name='[location]' role='dimension' type='nominal' />
+      <column caption='Name' datatype='string' name='[name]' role='dimension' type='nominal' />
+      <column caption='Online Order' datatype='string' name='[online_order]' role='dimension' type='nominal' />
+      <column caption='Rating' datatype='real' name='[rating]' role='measure' type='quantitative' />
+      <column caption='Rest Type' datatype='string' name='[rest_type]' role='dimension' type='nominal' />
+      <column caption='Type' datatype='string' name='[type]' role='dimension' type='nominal' />
+      <column caption='Votes' datatype='integer' name='[votes]' role='measure' type='quantitative' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/dilee/AppData/Local/Temp/TableauTemp/#TableauTemp_1fw9dqf0jfhtjn16x52ty0lxatbg.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='07/17/2025 05:51:35 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>id</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[id]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>id</remote-alias>
+              <ordinal>0</ordinal>
+              <family>zomatocleaned.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>30336</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[zomatocleaned.csv_BCC42EC9AA1049D9A301101514947705]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>name</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[name]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>name</remote-alias>
+              <ordinal>1</ordinal>
+              <family>zomatocleaned.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>6296</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[zomatocleaned.csv_BCC42EC9AA1049D9A301101514947705]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>online_order</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[online_order]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>online_order</remote-alias>
+              <ordinal>2</ordinal>
+              <family>zomatocleaned.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[zomatocleaned.csv_BCC42EC9AA1049D9A301101514947705]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>book_table</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[book_table]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>book_table</remote-alias>
+              <ordinal>3</ordinal>
+              <family>zomatocleaned.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[zomatocleaned.csv_BCC42EC9AA1049D9A301101514947705]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>rating</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[rating]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>rating</remote-alias>
+              <ordinal>4</ordinal>
+              <family>zomatocleaned.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>42</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[zomatocleaned.csv_BCC42EC9AA1049D9A301101514947705]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>votes</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[votes]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>votes</remote-alias>
+              <ordinal>5</ordinal>
+              <family>zomatocleaned.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1689</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[zomatocleaned.csv_BCC42EC9AA1049D9A301101514947705]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>location</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[location]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>location</remote-alias>
+              <ordinal>6</ordinal>
+              <family>zomatocleaned.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>120</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[zomatocleaned.csv_BCC42EC9AA1049D9A301101514947705]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>rest_type</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[rest_type]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>rest_type</remote-alias>
+              <ordinal>7</ordinal>
+              <family>zomatocleaned.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>119</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[zomatocleaned.csv_BCC42EC9AA1049D9A301101514947705]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>dish_liked</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[dish_liked]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>dish_liked</remote-alias>
+              <ordinal>8</ordinal>
+              <family>zomatocleaned.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4972</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[zomatocleaned.csv_BCC42EC9AA1049D9A301101514947705]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>cuisines</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[cuisines]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>cuisines</remote-alias>
+              <ordinal>9</ordinal>
+              <family>zomatocleaned.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2707</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[zomatocleaned.csv_BCC42EC9AA1049D9A301101514947705]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>approx_cost</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[approx_cost]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>approx_cost</remote-alias>
+              <ordinal>10</ordinal>
+              <family>zomatocleaned.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>68</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[zomatocleaned.csv_BCC42EC9AA1049D9A301101514947705]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>type</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[type]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>type</remote-alias>
+              <ordinal>11</ordinal>
+              <family>zomatocleaned.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>8</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[zomatocleaned.csv_BCC42EC9AA1049D9A301101514947705]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='zomatocleaned.csv' id='zomatocleaned.csv_BCC42EC9AA1049D9A301101514947705'>
+            <properties context=''>
+              <relation connection='textscan.11tfwvm0j9u5j61d29m0o0ozjgqn' name='zomatocleaned.csv' table='[zomatocleaned#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+                  <column datatype='integer' name='id' ordinal='0' />
+                  <column datatype='string' name='name' ordinal='1' />
+                  <column datatype='string' name='online_order' ordinal='2' />
+                  <column datatype='string' name='book_table' ordinal='3' />
+                  <column datatype='real' name='rating' ordinal='4' />
+                  <column datatype='integer' name='votes' ordinal='5' />
+                  <column datatype='string' name='location' ordinal='6' />
+                  <column datatype='string' name='rest_type' ordinal='7' />
+                  <column datatype='string' name='dish_liked' ordinal='8' />
+                  <column datatype='string' name='cuisines' ordinal='9' />
+                  <column datatype='integer' name='approx_cost' ordinal='10' />
+                  <column datatype='string' name='type' ordinal='11' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Sheet 1'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='zomatocleaned' name='federated.0kfi7a10ffwmk915ee50511crgb5' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0kfi7a10ffwmk915ee50511crgb5'>
+            <column caption='Location' datatype='string' name='[location]' role='dimension' type='nominal' />
+            <column-instance column='[location]' derivation='None' name='[none:location:nk]' pivot='key' type='nominal' />
+            <column-instance column='[online_order]' derivation='None' name='[none:online_order:nk]' pivot='key' type='nominal' />
+            <column caption='Online Order' datatype='string' name='[online_order]' role='dimension' type='nominal' />
+            <column caption='Rating' datatype='real' name='[rating]' role='measure' type='quantitative' />
+            <column-instance column='[rating]' derivation='Sum' name='[sum:rating:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0kfi7a10ffwmk915ee50511crgb5].[none:online_order:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.0kfi7a10ffwmk915ee50511crgb5].[sum:rating:qk]</rows>
+        <cols>[federated.0kfi7a10ffwmk915ee50511crgb5].[none:location:nk]</cols>
+      </table>
+      <simple-id uuid='{45AC23EC-3398-4962-9830-0C099A64A9E7}' />
+    </worksheet>
+  </worksheets>
+  <windows saved-dpi-scale-factor='1.25' source-height='37'>
+    <window class='worksheet' maximized='true' name='Sheet 1'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0kfi7a10ffwmk915ee50511crgb5].[none:online_order:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0kfi7a10ffwmk915ee50511crgb5].[none:location:nk]</field>
+            <field>[federated.0kfi7a10ffwmk915ee50511crgb5].[none:online_order:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{6BD4C5F4-C8C9-4DA2-A54C-83694EF97600}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Sheet 1' width='192'>
+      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
+    </thumbnail>
+  </thumbnails>
+</workbook>
